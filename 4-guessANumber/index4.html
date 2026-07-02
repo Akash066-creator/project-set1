@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!--
+      Need a visual blank slate?
+      Remove all code in `styles.css`!
+    -->
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="styles4.css" />
+    <script type="module" src="script4.js"></script>
+  </head>
+  <body>
+    <nav>
+      <a href="../index.html" aria-current="page">Home</a>
+      <a href="page4.html">Other page</a>
+    </nav>
+    <main>
+        <div id="wrapper">
+            <h1>Number guessing game</h1>
+            <p>Try and guess a rndome number between 1 and 100.</p>
+            <p>You have 10 attempts to guess the rigth number.</p></br>
+            
+            <form class="form">
+                <label for="guessFeild" id="guess">Guess a number</label></br>
+                <input type="text" id="guessFeild" class="guessFeild"></br>
+                <input type="submit" id="sub" value="Submit guess" class="guessFeild">
+            </form>
+
+            <div class="resultParas">
+                <p>Previous Guesses : <span class="guesses"></span></p>
+                <p>Guesses Remaining : <span class="lastResult">10</span></p>
+                <p class="lowOrHi"></p>
+            </div>
+        </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: white;
+  background-color:#555;
+}
+
+#wrapper{
+    text-align: center;
+    
+    
+}
+#guess{
+    font-size: 50px;
+    font-weight: 200;
+}
+input{
+    height: 40px;
+
+}
+
+#sub{
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: #222;
+    color: white;
+    font-size: 20px;
+    /* border: none; */
+}
+#guessFeild{
+    width:200px;
+    font-size: 25px;
+    font-weight: 500px;
+    text-align: center;
+}

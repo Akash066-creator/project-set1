@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!--
+      Need a visual blank slate?
+      Remove all code in `styles.css`!
+    -->
+    <link rel="stylesheet" href="styles2.css" />
+    <script type="module" src="script2.js"></script>
+  </head>
+  <body>
+    <nav>
+      <a href="../index.html" aria-current="page">Home</a>
+      <a href="page2.html">Other page</a>
+    </nav>
+    <main>
+      
+      <div class="form">
+        <h1>BMI Calculator</h1>
+        <form >
+          <p><label>Height in CM : </label><input type="text" id="height"></p>
+          <p><label>Weight in KG : </label><input type="text" id="weight"></p>
+          
+          <button>Calculate</button>
+
+          <div id="results"></div>
+          <div id="description"></div>
+
+          <div id="weight-guide">
+            <h3>BMI weight Guide</h3>
+            <p>Under weight = Less than 18.6</p>
+            <p>Normal range = 18.6 and 24.9</p>
+            <p>Overweight = Greater than 24.9</p>
+          </div>
+        </form> 
+      </div>
+    </main>
+  </body>
+</html>
